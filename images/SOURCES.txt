@@ -1,0 +1,6 @@
+Sample images are from the scikit-image sample dataset (skimage.data).
+cat.jpg: chelsea(), Stefan van der Walt; public domain/CC0 per dataset documentation.
+coffee.jpg: coffee(), photograph by Rachel Michetti; CC0 per dataset documentation.
+astronaut.jpg: astronaut(), NASA (Eileen Collins); public domain per dataset documentation.
+See https://scikit-image.org/docs/stable/api/skimage.data.html for source details.
+You can delete these samples and add any local JPG/PNG/WebP/BMP image here.
